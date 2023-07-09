@@ -1,0 +1,1 @@
+![IPEX Expansion Interface Board IO 1.2306.101 - Beta Schematic](https://ditronix.net/wp-content/uploads/2023/07/IPEX-Expansion-Interface-Board-IO-1.2306.101-Beta-Schematic.png)
