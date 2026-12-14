@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the IPEX-IoT-Power-Energy-Controller-Expansion-Board wiki!
 
 New Board for July 2023
