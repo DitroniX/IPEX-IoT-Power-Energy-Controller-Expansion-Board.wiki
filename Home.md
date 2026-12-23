@@ -1,11 +1,9 @@
-[Read the project updates](Updates).
-
 Welcome to the IPEX-IoT-Power-Energy-Controller-Expansion-Board wiki!
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Code docs](https://docs.ditronix.net/code/IPEX-IoT-Power-Energy-Controller-Expansion-Board/) · [GitHub Wiki](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki) · [Discussions](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/discussions)
+[Code docs](https://docs.ditronix.net/code/IPEX-IoT-Power-Energy-Controller-Expansion-Board/) · [GitHub Wiki](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/discussions)
 <!-- /ditronix-guide-links -->
 
 New Board for July 2023

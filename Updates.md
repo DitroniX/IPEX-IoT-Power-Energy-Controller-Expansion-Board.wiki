@@ -1,5 +1,9 @@
 # Updates to the IPEX Controller Expansion Board project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to IPEX Controller Expansion Board, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
